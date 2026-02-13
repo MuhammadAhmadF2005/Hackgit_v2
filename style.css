@@ -1,0 +1,67 @@
+/* Ma-Salamat Theme: Pink & Teal */
+
+/* General App Background */
+.stApp {
+    background-color: #FAFAFA; /* Very light grey/white for cleanliness */
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #E0F2F1; /* Light Teal */
+    border-right: 1px solid #009688;
+}
+
+/* Titles and Headers */
+h1, h2, h3 {
+    color: #00796B !important; /* Dark Teal */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Chat Bubbles - User */
+.stChatMessage.st-emotion-cache-1c7y2kd { 
+    background-color: #E91E63; /* Pink */
+    color: white;
+    border-radius: 15px 15px 0 15px;
+}
+
+/* Chat Bubbles - Assistant */
+.stChatMessage.st-emotion-cache-1280jgd {
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-radius: 15px 15px 15px 0;
+}
+
+/* Custom Buttons */
+.stButton>button {
+    background-color: #E91E63; /* Pink */
+    color: white !important;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+}
+
+.stButton>button:hover {
+    background-color: #C2185B; /* Darker Pink */
+}
+
+/* Thinking Trace Styling */
+.thinking-box {
+    background-color: #FFF3E0;
+    border-left: 5px solid #FF9800;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+    color: #5D4037;
+}
+
+/* Vital Signs Highlight */
+.vital-danger {
+    color: #D32F2F; /* Red */
+    font-weight: bold;
+}
+
+.vital-normal {
+    color: #388E3C; /* Green */
+    font-weight: bold;
+}
